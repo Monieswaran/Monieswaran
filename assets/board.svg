@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="t d">
+<title id="t">Monieswaran Saravanan, full-stack engineer</title>
+<desc id="d">A railway departure board listing PageProof (running), Pindot (boarding) and AI agents (arriving), with a train passing below.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace}
+.r{animation:in .6s both}
+.b{animation:bl 2s steps(1) infinite}
+.tr{animation:go 14s linear infinite}
+@keyframes in{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@keyframes bl{0%,70%{opacity:1}71%,100%{opacity:.25}}
+@keyframes go{from{transform:translateX(-420px)}to{transform:translateX(920px)}}
+@media (prefers-reduced-motion:reduce){.r,.b{animation:none}.tr{animation:none;transform:translateX(250px)}}
+</style>
+<defs><clipPath id="c"><rect width="900" height="400" rx="16"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="900" height="400" fill="#10151c"/>
+<rect width="900" height="104" fill="#1b4f9c"/>
+<text x="36" y="51" font-size="32" font-weight="700" fill="#fff">MONIESWARAN SARAVANAN</text>
+<text x="36" y="82" font-size="19" fill="#dce8fb">Full-stack engineer, next stop: AI engineering</text>
+<text x="864" y="51" text-anchor="end" font-size="22" font-weight="700" fill="#ffd166">CHENNAI</text>
+<g font-size="15" fill="#93a1b3"><text x="36" y="136">PF</text><text x="92" y="136">TRAIN</text><text x="290" y="136">ROUTE</text><text x="864" y="136" text-anchor="end">STATUS</text></g>
+<g class="r" style="animation-delay:0.3s"><rect x="24" y="150" width="852" height="48" rx="6" fill="#1a212b"/>
+<text x="36" y="181" font-size="20" fill="#93a1b3">01</text><text x="92" y="181" font-size="22" font-weight="700" fill="#ffb52e">PAGEPROOF</text>
+<text x="290" y="181" font-size="19" fill="#e6edf3">Chat with PDFs, cited answers</text><text class="b" style="animation-delay:0.0s" x="864" y="181" text-anchor="end" font-size="20" font-weight="700" fill="#5ee08a">RUNNING</text></g>
+<g class="r" style="animation-delay:0.6499999999999999s"><rect x="24" y="206" width="852" height="48" rx="6" fill="#1a212b"/>
+<text x="36" y="237" font-size="20" fill="#93a1b3">02</text><text x="92" y="237" font-size="22" font-weight="700" fill="#ffb52e">PINDOT</text>
+<text x="290" y="237" font-size="19" fill="#e6edf3">Open-source GPS camera</text><text class="b" style="animation-delay:0.6s" x="864" y="237" text-anchor="end" font-size="20" font-weight="700" fill="#ffb52e">BOARDING</text></g>
+<g class="r" style="animation-delay:1.0s"><rect x="24" y="262" width="852" height="48" rx="6" fill="#1a212b"/>
+<text x="36" y="293" font-size="20" fill="#93a1b3">03</text><text x="92" y="293" font-size="22" font-weight="700" fill="#ffb52e">AI AGENTS</text>
+<text x="290" y="293" font-size="19" fill="#e6edf3">Learning: MCP, Rust</text><text class="b" style="animation-delay:1.2s" x="864" y="293" text-anchor="end" font-size="20" font-weight="700" fill="#6cc7ff">ARRIVING</text></g>
+<path d="M0 381H900" stroke="#5b6878" stroke-width="3"/><path d="M0 388H900" stroke="#3a4552" stroke-width="6" stroke-dasharray="10 14"/><g class="tr">
+<path d="M0 338h126v36h-126z" fill="#2f6fd0"/><path d="M0 364h126" stroke="#ffd166" stroke-width="4"/>
+<rect x="10" y="346" width="19" height="11" rx="2" fill="#dff1ff"/>
+<rect x="38" y="346" width="19" height="11" rx="2" fill="#dff1ff"/>
+<rect x="66" y="346" width="19" height="11" rx="2" fill="#dff1ff"/>
+<rect x="94" y="346" width="19" height="11" rx="2" fill="#dff1ff"/>
+<circle cx="22" cy="375" r="5" fill="#93a1b3"/>
+<circle cx="38" cy="375" r="5" fill="#93a1b3"/>
+<circle cx="88" cy="375" r="5" fill="#93a1b3"/>
+<circle cx="104" cy="375" r="5" fill="#93a1b3"/>
+<path d="M130 338h126v36h-126z" fill="#2f6fd0"/><path d="M130 364h126" stroke="#ffd166" stroke-width="4"/>
+<rect x="140" y="346" width="19" height="11" rx="2" fill="#dff1ff"/>
+<rect x="168" y="346" width="19" height="11" rx="2" fill="#dff1ff"/>
+<rect x="196" y="346" width="19" height="11" rx="2" fill="#dff1ff"/>
+<rect x="224" y="346" width="19" height="11" rx="2" fill="#dff1ff"/>
+<circle cx="152" cy="375" r="5" fill="#93a1b3"/>
+<circle cx="168" cy="375" r="5" fill="#93a1b3"/>
+<circle cx="218" cy="375" r="5" fill="#93a1b3"/>
+<circle cx="234" cy="375" r="5" fill="#93a1b3"/>
+<path d="M260 338h92q28 4 36 36h-128z" fill="#2f6fd0"/><path d="M260 364h125" stroke="#ffd166" stroke-width="4"/>
+<rect x="270" y="346" width="19" height="11" rx="2" fill="#dff1ff"/>
+<rect x="298" y="346" width="19" height="11" rx="2" fill="#dff1ff"/>
+<rect x="326" y="346" width="19" height="11" rx="2" fill="#dff1ff"/>
+<circle cx="282" cy="375" r="5" fill="#93a1b3"/>
+<circle cx="298" cy="375" r="5" fill="#93a1b3"/>
+<circle cx="348" cy="375" r="5" fill="#93a1b3"/>
+<circle cx="364" cy="375" r="5" fill="#93a1b3"/>
+</g></g></svg>
